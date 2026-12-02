@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="LabelMyLab">
+  <rect width="512" height="512" rx="112" fill="#1f8a8a"/>
+  <g transform="translate(0 -6)">
+    <polygon points="256,126 373.8,194 256,262 138.2,194" fill="#ffffff"/>
+    <polygon points="138.2,194 256,262 256,398 138.2,330" fill="#d2ebeb"/>
+    <polygon points="256,262 373.8,194 373.8,330 256,398" fill="#a5d6d6"/>
+    <g>
+      <ellipse cx="256" cy="148.7" rx="15" ry="8.7" fill="#ef6f6c"/>
+      <ellipse cx="295.3" cy="171.3" rx="15" ry="8.7" fill="#f4b942"/>
+      <ellipse cx="334.5" cy="194" rx="15" ry="8.7" fill="#4aa8d8"/>
+      <ellipse cx="216.7" cy="171.3" rx="15" ry="8.7" fill="#f4b942"/>
+      <ellipse cx="256" cy="194" rx="15" ry="8.7" fill="#dbe9e9"/>
+      <ellipse cx="295.3" cy="216.7" rx="15" ry="8.7" fill="#ef6f6c"/>
+      <ellipse cx="177.5" cy="194" rx="15" ry="8.7" fill="#4aa8d8"/>
+      <ellipse cx="216.7" cy="216.7" rx="15" ry="8.7" fill="#ef6f6c"/>
+      <ellipse cx="256" cy="239.3" rx="15" ry="8.7" fill="#f4b942"/>
+    </g>
+    <g transform="matrix(0.866 -0.5 0 1 256 262)">
+      <rect x="22" y="38" width="92" height="62" rx="9" fill="#f4b942"/>
+      <rect x="36" y="54" width="64" height="9" rx="4.5" fill="#1f6f6f"/>
+      <rect x="36" y="72" width="42" height="9" rx="4.5" fill="#1f6f6f"/>
+    </g>
+    <g transform="matrix(0.866 0.5 0 1 138.2 194)">
+      <rect x="52" y="26" width="32" height="84" rx="10" fill="#b4dada"/>
+      <rect x="52" y="64" width="32" height="46" rx="10" fill="#1f8a8a"/>
+    </g>
+  </g>
+</svg>

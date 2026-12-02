@@ -1,0 +1,11 @@
+{
+  "name": "labelmylab",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --import ./tests/helpers/register.mjs --test",
+    "serve": "python3 scripts/dev-server.py 8123",
+    "sw": "node scripts/update-sw.mjs"
+  }
+}
